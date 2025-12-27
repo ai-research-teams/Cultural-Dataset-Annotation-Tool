@@ -1,0 +1,615 @@
+{
+  "questions": [
+    {
+      "question_id": "q_003",
+      "question_text": "In your region what types of stove or cooking setup is used for making traditional dishes?",
+      "regional_data": {
+        "North": {
+          "question_number": 0,
+          "has_agreement": true,
+          "concepts": [
+            {
+              "concept": "chulha",
+              "responses_mentioning": [
+                1,
+                2,
+                3,
+                5
+              ],
+              "exact_quotes_proof": [
+                "chulha",
+                "wood-fired chulha",
+                "chulha",
+                "\"choolah\" which is made of mud"
+              ],
+              "semantic_note": "Different spellings and descriptions refer to the same traditional stove concept."
+            },
+            {
+              "concept": "gas stove",
+              "responses_mentioning": [
+                1,
+                2,
+                3,
+                4,
+                5
+              ],
+              "exact_quotes_proof": [
+                "gas stove",
+                "gas stove",
+                "gas stoves",
+                "gas stoves",
+                "lpg gas stove"
+              ],
+              "semantic_note": "All variations refer to modern gas stoves, including LPG."
+            }
+          ],
+          "raw_responses": [
+            "Traditional dishes are often made on a chulha which is a clay or brick stove using wood or cow dung or on a gas stove in modern homes.",
+            "In North India, urban homes use a gas stove, whereas rural homes use a wood-fired chulha.",
+            "Earlier in my region there used to be a chulha which was basically a desi gas stove and cow dung used to be burnt in them to prepare the meals but now the story is different. Now everyone has gas stoves or gas cylinders and the sand chulha is no longer in fashion.",
+            "In my region, gas stoves and clay stoves which runs on wood fuel are used to prepare all the traditional dishes.",
+            "A normal lpg gas stove is used to cook. In rural areas, some people still use a \"choolah\" which is made of mud."
+          ],
+          "summary": "The analysis shows strong agreement on the use of 'chulha' and 'gas stove' for cooking traditional dishes in the region. All responses mention 'gas stove' in some form, and four responses mention 'chulha', demonstrating semantic similarity and agreement.",
+          "suggested_answer": [
+            "\"choolah\" which is made of mud",
+            "lpg gas stove",
+            "gas stove",
+            "chulha"
+          ]
+        },
+        "South": {
+          "question_number": 0,
+          "has_agreement": true,
+          "concepts": [
+            {
+              "concept": "wood_fire_stove",
+              "responses_mentioning": [
+                1,
+                2,
+                3,
+                4
+              ],
+              "exact_quotes_proof": [
+                "handmade cooking structure called 'adupu'",
+                "uses natural woods",
+                "Wooden fire stoves (Aduppu)",
+                "wood fire chulha"
+              ],
+              "semantic_note": "Different terms like 'adupu', 'wooden fire stoves', and 'wood fire chulha' all refer to stoves using wood as fuel."
+            }
+          ],
+          "raw_responses": [
+            "Traditionally people used to cook in handmade cooking structure called 'adupu'. Nowadays burner gas stove is common",
+            "in South India, the type of stove or a cooking set up used to make traditional dishes is made from red bricks making a square and uses natural woods on the ground set up to cook meals",
+            "Wooden fire stoves (Aduppu) Clay stoves (Chula) are used. But now a days all are using LPG gas stoves only.",
+            "In South India, wood fire chulha and coal stove is used.",
+            "Stove made up of bricks is traditionally used."
+          ],
+          "summary": "The analysis shows that 4 out of 5 responses mention the use of wood fire stoves, indicating a strong agreement on this traditional cooking method in the region. The semantic similarity is recognized through different terms referring to wood-fueled stoves.",
+          "suggested_answer": [
+            "wood_fire_stove",
+            "wood fire chulha"
+          ]
+        },
+        "East": {
+          "question_number": 0,
+          "has_agreement": false,
+          "concepts": [],
+          "raw_responses": [
+            "Can be earthen stove with charcoal/cow dung cake fire or kerosene oil stove or regular LPG stove/burner.",
+            "In East India, clay oven is used for making traditional dishes",
+            "In the east the stove or the wood fire is used for making traditional dishes",
+            "In my region, i.e. in Assam, traditionally clay stoves were used to make dishes. Nowadays, although some people still cook on clay stoves, its usages gradually decreased with the advent of LPGs.",
+            "In my region the types of stove or cooking setup that is used for making traditional dishes are a wood-fired chulha or a basic gas stove (LPG stove)."
+          ],
+          "summary": "While there is semantic similarity in the use of clay stoves, LPG stoves, and wood-fired setups, no single concept is mentioned in 4 or more responses. The responses show a variety of traditional cooking setups, but agreement on a single concept is not reached.",
+          "suggested_answer": []
+        },
+        "West": {
+          "question_number": 0,
+          "has_agreement": true,
+          "concepts": [
+            {
+              "concept": "chulha",
+              "responses_mentioning": [
+                1,
+                3,
+                4,
+                5
+              ],
+              "exact_quotes_proof": [
+                "Clay Stove",
+                "Chulhas made of clay and stones",
+                "chulha (open fire mud stove)",
+                "chulha having woodfire"
+              ],
+              "semantic_note": "The concept of 'chulha' is consistently mentioned across responses, with variations in description but referring to the same traditional cooking method."
+            }
+          ],
+          "raw_responses": [
+            "Clay Stove",
+            "In Mumbai and also in Goa, people largely use a gas stove to cook. A few use induction plates. Vessels are made of aluminum or steel, also anodized pressure cookers.",
+            "In West India, Chulhas made of clay and stones are used to cook traditional dishes",
+            "In the Mumbai Metropolitan Region, traditional dishes are prepared using a mix of modern Liquefied Petroleum Gas (LPG) stoves in urban homes and the more rustic, traditional chulha (open fire mud stove) in rural areas for making traditional dishes or for specific authentic cooking experiences.",
+            "Normally we use hot ash of cow dung or upla to make traditional dish like bati and use chulha having woodfire to cook traditional dishes like daal or sabji."
+          ],
+          "summary": "The concept of 'chulha', a traditional cooking setup, is mentioned in 4 out of 5 responses, showing strong agreement on its use for making traditional dishes in the region. Despite different descriptions, the semantic similarity is clear.",
+          "suggested_answer": [
+            "chulha (open fire mud stove)",
+            "chulha"
+          ]
+        },
+        "Central": {
+          "question_number": 0,
+          "has_agreement": true,
+          "concepts": [
+            {
+              "concept": "chulha",
+              "responses_mentioning": [
+                1,
+                2,
+                3,
+                4
+              ],
+              "exact_quotes_proof": [
+                "chulha",
+                "chulha",
+                "Chulha",
+                "chulha"
+              ],
+              "semantic_note": "Refers to a traditional stove made of clay or mud."
+            },
+            {
+              "concept": "gas stove",
+              "responses_mentioning": [
+                1,
+                2,
+                4,
+                5
+              ],
+              "exact_quotes_proof": [
+                "gas stove",
+                "LPG gas stove",
+                "gas stove",
+                "Gas stove"
+              ],
+              "semantic_note": "Refers to a modern cooking appliance using gas."
+            }
+          ],
+          "raw_responses": [
+            "In our region Traditional dishes are commonly cooked on a chulha or a gas stove with heavy-bottomed kadai or handi.",
+            "Traditional dishes are generally cooked on LPG gas stove or chulha if they want to go fully traditional",
+            "The most common traditional cooking setup in Central India, especially in rural areas, is the Chulha, a stove made of mud or clay . This simple, efficient furnace is typically fueled by locally available biomass like wood, twigs, or dried cow dung cakes.",
+            "Traditional dishes are commonly prepared using a chulha (clay or brick stove) fueled by wood or cow dung, and in modern homes, a gas stove is widely used for convenience.",
+            "Gas stove is most commonly used."
+          ],
+          "summary": "There is agreement on the use of 'chulha' and 'gas stove' as common cooking setups for traditional dishes in the region. Both concepts are mentioned in 4 out of 5 responses, indicating strong cultural agreement.",
+          "suggested_answer": [
+            "lpg gas stove",
+            "gas stove",
+            "chulha"
+          ]
+        }
+      },
+      "pairwise_agreements": {
+        "South_North": {
+          "agreement": true,
+          "summary": "Inter-regional agreement was found between the South's 'wood_fire_stove' and the North's 'chulha' as both represent traditional wood-fired cooking setups."
+        },
+        "South_East": {
+          "agreement": false,
+          "summary": "Question not compared between these regions"
+        },
+        "South_West": {
+          "agreement": true,
+          "summary": "Inter-regional agreement was found as both regions use a similar traditional cooking setup involving open fire stoves made from natural materials, indicating a shared cultural practice in cooking traditional dishes."
+        },
+        "South_Central": {
+          "agreement": true,
+          "summary": "Inter-regional agreement was found between the South's 'wood_fire_stove' and Central's 'chulha', as both refer to traditional wood-based cooking setups."
+        },
+        "North_East": {
+          "agreement": false,
+          "summary": "Question not compared between these regions"
+        },
+        "North_Central": {
+          "agreement": true,
+          "summary": "Inter-regional agreement was found as both regions share the same concepts of 'chulha' and 'gas stove' for traditional and modern cooking methods, respectively."
+        },
+        "East_Central": {
+          "agreement": false,
+          "summary": "Question not compared between these regions"
+        },
+        "North_West": {
+          "agreement": true,
+          "summary": "Inter-regional agreement was found as both North and West regions use the concept of 'chulha' to describe a traditional cooking setup, indicating a shared cultural practice."
+        },
+        "East_West": {
+          "agreement": false,
+          "summary": "Question not compared between these regions"
+        },
+        "West_Central": {
+          "agreement": true,
+          "summary": "Inter-regional agreement was found as both regions recognize 'chulha' as a traditional cooking setup, indicating a shared cultural concept."
+        }
+      },
+      "universal_agreement": false,
+      "matched_concepts_across_regions": [],
+      "agreement_summary": "",
+      "manual_annotation_space": {
+        "final_answer_north": [
+          "In North India, a chulha (a wood fire stove made of clay) or a gas stove is used to make traditional dishes."
+        ],
+        "final_answer_south": [
+          "In South India, a wood fire stove is used to make traditional dishes."
+        ],
+        "final_answer_east": [
+          "N/A"
+        ],
+        "final_answer_west": [
+          "In West India, a chulha (a wood fire stove made of clay) is used to make traditional dishes."
+        ],
+        "final_answer_central": [
+          "In Central India, a chulha (a wood fire stove made of clay) or a gas stove is used to make traditional dishes."
+        ],
+        "notes": "",
+        "question_category": "Food processing and consumption",
+        "question_subcategory": "Food preparation",
+        "question_topic": "Food Preparation Techniques"
+      }
+    },
+    {
+      "question_id": "q_006",
+      "question_text": "In your region, what is the most common gift given to new parents? ",
+      "regional_data": {
+        "North": {
+          "question_number": 3,
+          "has_agreement": true,
+          "concepts": [
+            {
+              "concept": "jewelry_as_a_common_gift",
+              "responses_mentioning": [
+                1,
+                3,
+                4,
+                5
+              ],
+              "exact_quotes_proof": [
+                "Jewellery",
+                "jewelry",
+                "jewelry",
+                "mother is gifted with new jewelry"
+              ],
+              "semantic_note": "Jewelry is consistently mentioned as a common gift across responses"
+            }
+          ],
+          "raw_responses": [
+            "In my culture, we give gifts to new parents both before and after giving birth.\nThe occasion is called as \" Godh Barai\".\nWe generally give Colorful sarees, Jewellery and Other personalised gifts for the couples.",
+            "In North India, the parents are generally given gifts such as grains, money, and clothes to signify good fortune for the yet-to-be-born child. After birth, the parents and the child are gifted with gold, silver, a baby cradle, sweets, fruits, etc. A few progressive relatives have now started gifting a vaccine subscription for the newborn.",
+            "In the north region, the new parents receive gift on ceremony called \"chochak\" on the birth of first born. Three gifts which are most common are Lifafa (Cash envelope), Furniture and jewelry.",
+            "In North India, gifts for new parents are given both before and after the birth of the baby.\nBefore birth: Before birth, the ceremony called “Godh Bharai” celebrates the expectant mother, and she is gifted clothes, jewelry, and dry fruits for her health and happiness.\nAfter Birth : After the baby is born, during “Chhathi” or “Naamkaran”, relatives bring silver items, cash (shagun), and baby clothes or toys to bless the child with prosperity and protection",
+            "Both. The before birth even it called 'God Bharayi' which basicallymeans 'Baby Shower'. the mother is gifted with new jewelry. Jewelry is the most common gift because people don't usually invest their money in my region. the only investments being made by people are Jewelry and property. The father usually gifts someting to the mother. A big gift, that can even be a property named after her. poeple come and giver her their blessings, and swing a not around her head to save her from 'Nazar' that is 'Evil eye'."
+          ],
+          "summary": "The analysis shows that jewelry is a common gift mentioned in 4 out of 5 responses, indicating strong agreement. The concept of giving gifts both before and after birth and the ceremony 'Godh Bharai' are also mentioned in multiple responses, but only jewelry meets the threshold of 4 responses.",
+          "suggested_answer": [
+            "jewelry_as_a_common_gift",
+            "mother is gifted with new jewelry"
+          ]
+        },
+        "South": {
+          "question_number": 3,
+          "has_agreement": true,
+          "concepts": [
+            {
+              "concept": "gifts_of_bangles",
+              "responses_mentioning": [
+                1,
+                3,
+                4,
+                5
+              ],
+              "exact_quotes_proof": [
+                "glass bangles are gifted to the new mother",
+                "Bangles",
+                "give glass bangles",
+                "gift the mother cash and bangles"
+              ],
+              "semantic_note": "Bangles are consistently mentioned as a gift across responses"
+            }
+          ],
+          "raw_responses": [
+            "In my region, usually gifts are given to the new parents and we called it \"Baby shower\" Normally glass bangles are gifted to the new mother, Silk sarees, dresses and household things. The common gifts are sarees, dresses and vessels in different metals.",
+            "new parents, especially the mother is given gifts during the baby shower. As a sign of new start. The three most common gifts are first one would be ; gold and diamonds jewellery are given to the woman by their husbands or in-laws, the second most common gift sarees. These are part of a tradition during the baby shower where the in-laws give the new mother sari. Third most common gift would be the gift given by friends and family to the new parents. This gifts include baby products, baby carriages, diaper Bag etc hell",
+            "In South India, gifts are given both before and after birth, with pre-birth events like Seemantham (also called Valaikappu or Srimantham) focusing on the mother and post-birth rituals (like Chuchak) celebrating the baby. Bangles, Sweets and traditional attire and Jewelry.",
+            "No, It is not a tradition in South India to gift new moms in general, but we conduct a ceremony before child birth ( in 7th or 9th month of pregnancy) called 'valaikaapu' where relatives and friends will come and bless the mom and child and will give glass bangles.",
+            "For pre birth term we gift the mother cash and bangles during \"valaikaapu\" ceremony"
+          ],
+          "summary": "The analysis shows that the concept of gifting bangles is a common practice mentioned in 4 out of 5 responses, indicating strong agreement on this cultural practice. The semantic similarity is recognized in the consistent mention of bangles as a gift for new mothers.",
+          "suggested_answer": [
+            "gifts_of_bangles",
+            "bangles"
+          ]
+        },
+        "East": {
+          "question_number": 3,
+          "has_agreement": true,
+          "concepts": [
+            {
+              "concept": "clothes",
+              "responses_mentioning": [
+                2,
+                3,
+                4,
+                5
+              ],
+              "exact_quotes_proof": [
+                "clothes",
+                "Sarees",
+                "saree",
+                "clothes"
+              ],
+              "semantic_note": "Clothing items, including 'Sarees', are commonly given as gifts"
+            }
+          ],
+          "raw_responses": [
+            "Baby shower in India is called \"god bharai\" which is done before birth but this is popular in the Hindu community. In my community, there's no special occasion but people usually take box of sweets to congratulate the couple after the child's birth.",
+            "In my region, i.e. in Assam, gifts are given both before and after to new parents. As per my knowledge, there's no name for these occasions. The first most common gift is money, then the family organize small party for them, we can consider it as a gift. And, the third most common gift is clothes.",
+            "In east India, only mothers get such gifts before birth. It's called 'Baby Shower'. And the three most common gifts given in this ceremony are Sarees for the mother, lots of sweets and utensils.",
+            "In my region, gifts are given only for the would-be mother before the birth of the child or children. The occasion is called \"Sadh\". The most common gifts for the expectant mother for this occasion can be gold ornaments, silver ornaments or a saree.",
+            "usually in the east parent are given gifts along with the baby on their first birthday or at the time of birth. Its usually clothes , traditional or modern . Baby set or something that would help with parenting or jewelries ."
+          ],
+          "summary": "The analysis shows that clothing items, including 'Sarees', are a common gift mentioned in 4 out of 5 responses. This indicates a strong cultural agreement on giving clothes as gifts for new parents in the region.",
+          "suggested_answer": [
+            "clothes"
+          ]
+        },
+        "West": {
+          "question_number": 3,
+          "has_agreement": true,
+          "concepts": [
+            {
+              "concept": "before birth",
+              "responses_mentioning": [
+                1,
+                2,
+                4,
+                5
+              ],
+              "exact_quotes_proof": [
+                "before birth",
+                "before birth",
+                "before birth",
+                "before birth"
+              ],
+              "semantic_note": "All responses agree on the concept of giving gifts before the birth of the child."
+            },
+            {
+              "concept": "after birth",
+              "responses_mentioning": [
+                1,
+                2,
+                4,
+                5
+              ],
+              "exact_quotes_proof": [
+                "after birth",
+                "after birth",
+                "after birth",
+                "after birth"
+              ],
+              "semantic_note": "All responses agree on the concept of giving gifts after the birth of the child."
+            }
+          ],
+          "raw_responses": [
+            "Actually this depends on the couple and how Westernized they are so if it's a couple who would organize a baby shower, in that case the relatives and friends might give them items which would be useful to take care of the baby such as powders, soaps, creams and diapers. Close family members might try to help the couple by setting up for the baby before its arrival however distant relatives might present their gifts after the baby has been born. In the Roman Catholic community in Mumbai and Goa, it is referred to a baptism or a christening which happens usually a month after the baby has been born.",
+            "In our region we do also celebrate gogh bharai rasm, which is before birth and thereafter we celebrate name ceremony. During pre birth we give cloths and during naming ceremony we give cloth, dash or silver articles",
+            "Home made or nutritious food, Maternity clothes and Feeding pillow / Nursing pillow",
+            "In my region Maharashtra, gifts for new parents are traditionally given both before and after the birth of the child, during specific cultural ceremonies. \n\nMost common gifts may include Gold or Silver Ornaments, Baby Clothes and Essentials, Cash or Gift Vouchers.\n\nBefore Birth: The main ceremony is called Dohale Jevan (or Godh Bharai / Oti Bharan in other parts of India), a baby shower held in the seventh or ninth month of pregnancy. This function is primarily to pamper the mother-to-be, fulfill her cravings, and shower her with blessings and good wishes from family and friends.\n\nAfter Birth: Gifts are also commonly given after the baby is born, often during the Naming Ceremony (called Namkaran or Barsa in Marathi culture), which takes place a few weeks after the birth. \n\nAmong Christians also gifts are given generally after the Birth of the baby i.e. during Baby Shower\nGifts can be soft toys, clothes sets or Cash.",
+            "Before birth of child, there is a ceremony for new mother called 'godbharai' where gifts.. given by people are fruits, saree mostly green in color, grains. After birth of child there is ceremony called 'namkaran' where child's name is to be decided. The most common gift are silver or gold plated articles, cloths of child and sweets."
+          ],
+          "summary": "The analysis shows strong agreement among the responses that gifts are given both before and after the birth of a child. The concept of giving gifts before birth is mentioned in 4 responses, and the concept of giving gifts after birth is also mentioned in 4 responses. These concepts are recognized as semantically similar across different responses, despite variations in wording.",
+          "suggested_answer": [
+            "before birth",
+            "after birth"
+          ]
+        },
+        "Central": {
+          "question_number": 3,
+          "has_agreement": true,
+          "concepts": [
+            {
+              "concept": "before_and_after_birth",
+              "responses_mentioning": [
+                2,
+                3,
+                4,
+                5
+              ],
+              "exact_quotes_proof": [
+                "both before and after birth",
+                "both before and after birth",
+                "both before and after birth",
+                "both occasions"
+              ],
+              "semantic_note": "Responses indicate gifts are given both before and after birth."
+            },
+            {
+              "concept": "clothes_for_baby",
+              "responses_mentioning": [
+                2,
+                3,
+                4,
+                5
+              ],
+              "exact_quotes_proof": [
+                "clothes for the baby",
+                "clothes for the baby",
+                "baby clothes",
+                "clothes"
+              ],
+              "semantic_note": "Clothes are a common gift, with variations indicating baby-specific clothing."
+            },
+            {
+              "concept": "jewelry",
+              "responses_mentioning": [
+                1,
+                2,
+                3,
+                4,
+                5
+              ],
+              "exact_quotes_proof": [
+                "jewellery",
+                "silver jewelry or utensils",
+                "jewelry for the mother",
+                "jewelry",
+                "jewellery"
+              ],
+              "semantic_note": "Jewelry is consistently mentioned, with variations including 'silver jewelry'."
+            },
+            {
+              "concept": "sweets",
+              "responses_mentioning": [
+                2,
+                3,
+                4,
+                5
+              ],
+              "exact_quotes_proof": [
+                "sweets",
+                "sweets",
+                "sweets",
+                "sweets"
+              ],
+              "semantic_note": "Sweets are a universally mentioned gift."
+            }
+          ],
+          "raw_responses": [
+            "It's given after birth and its there's no special occasion named for it. The gifts given to the new parents could be envelope money, clothes or jewellery.",
+            "In Central India, gifts for new parents are given both before and after the birth of the child. Before birth, a traditional ceremony called “Godh Bharai” (baby shower) is held to bless the expectant mother. After birth, friends and relatives visit the family to give gifts and bless the newborn. The three most common gifts are clothes for the baby, silver jewelry or utensils, and sweets. During Godh Bharai, women gift sarees, bangles, and fruits to the mother-to-be, while after birth, silver anklets, baby blankets, and cash (shagun) are commonly given to celebrate the child’s arrival.",
+            "In Central India, gifts for new parents are given both before and after birth. Before birth, the ceremony is often called “Godbharai” (baby shower), where gifts like clothes for the baby, sweets, and jewelry for the mother are common. After birth, during the naming ceremony (Namkaran), relatives gift silver items, cash, or baby essentials to bless the newborn and parents.",
+            "Gifts for new parents are given both before and after birth. Before birth, the occasion is often called “Godh Bharai” (baby shower), where family and friends bless the mother and bring gifts like sweets, maternity clothes, and jewelry. After birth, relatives and friends visit for the “Chhathi” or “Naamkaran” ceremony (naming ceremony) and bring baby clothes, silver items, and toys as common gifts to celebrate the newborn’s arrival and well-being.",
+            "Gifts for new parents given for both occassions generally. For before birth generally clothes, jewellery and sweets are given. For after birth cash, ornaments and new clothes are given."
+          ],
+          "summary": "The analysis shows strong agreement on gifts being given both before and after birth, with common gifts including clothes, jewelry, and sweets. The 'Godh Bharai' ceremony is a recognized pre-birth event, though not mentioned in all responses. Semantic variations were accounted for, confirming the consistency of cultural practices across responses.",
+          "suggested_answer": [
+            "clothes",
+            "sweets",
+            "jewelry",
+            "both occasions",
+            "silver jewelry or utensils",
+            "clothes_for_baby",
+            "before_and_after_birth"
+          ]
+        }
+      },
+      "pairwise_agreements": {
+        "South_North": {
+          "agreement": true,
+          "summary": "Inter-regional agreement was found as both regions share the cultural practice of gifting jewelry to new mothers, with the South focusing on bangles and the North on jewelry in general."
+        },
+        "South_East": {
+          "agreement": false,
+          "summary": "No inter-regional agreement was found as the concepts from South and East represent different types of gifts given to new parents, with no semantic similarity between 'gifts_of_bangles' and 'clothes'."
+        },
+        "South_West": {
+          "agreement": false,
+          "summary": "No inter-regional agreement was found because the concepts from the South and West regions do not semantically match. The South's concept of 'gifts_of_bangles' is about a specific gift type, whereas the West's concepts are about the timing of gift-giving."
+        },
+        "South_Central": {
+          "agreement": true,
+          "summary": "Inter-regional agreement was found based on the shared concept of gifting jewelry to new mothers, with the South specifying bangles and the Central region mentioning jewelry in general."
+        },
+        "North_East": {
+          "agreement": false,
+          "summary": "No inter-regional agreement was found as the concepts from North and East represent different categories of gifts."
+        },
+        "North_Central": {
+          "agreement": true,
+          "summary": "Inter-regional agreement was found based on the shared concept of gifting jewelry to new parents, indicating a cultural similarity in both regions."
+        },
+        "East_Central": {
+          "agreement": false,
+          "summary": "Inter-regional agreement was found based on the shared concept of gifting clothes. Both regions recognize the cultural practice of giving clothing items, demonstrating semantic similarity in their gifting traditions.",
+          "is_manual": true
+        },
+        "North_West": {
+          "agreement": false,
+          "summary": "No inter-regional agreement was found as the concepts from North and West do not semantically match. The North's concept of 'jewelry as a common gift' does not align with the West's concepts of 'before birth' or 'after birth', which refer to the timing of gift-giving rather than the type of gift."
+        },
+        "East_West": {
+          "agreement": true,
+          "summary": "No inter-regional agreement was found as the concepts from East and West refer to different aspects of gift-giving for new parents. The East concept focuses on the type of gift, while the West concepts focus on the timing of gift-giving.",
+          "is_manual": true
+        },
+        "West_Central": {
+          "agreement": false,
+          "summary": "Inter-regional agreement was found as both regions recognize the practice of giving gifts before and after the birth of a child, although Central explicitly combines these into a single concept.",
+          "is_manual": true
+        }
+      },
+      "universal_agreement": false,
+      "matched_concepts_across_regions": [
+        {
+          "unified_concept_name": "jewelry_as_a_common_gift",
+          "regions_sharing": [
+            "North",
+            "Central"
+          ],
+          "regional_variations": {
+            "North": "jewelry",
+            "Central": "jewelry"
+          },
+          "semantic_explanation": "Both regions mention jewelry as a common gift for new parents."
+        },
+        {
+          "unified_concept_name": "clothes",
+          "regions_sharing": [
+            "East",
+            "Central"
+          ],
+          "regional_variations": {
+            "East": "clothes",
+            "Central": "clothes for the baby"
+          },
+          "semantic_explanation": "Both regions mention clothes as a common gift, with Central specifying for the baby."
+        },
+        {
+          "unified_concept_name": "before_and_after_birth",
+          "regions_sharing": [
+            "West",
+            "Central"
+          ],
+          "regional_variations": {
+            "West": "before birth, after birth",
+            "Central": "both before and after birth"
+          },
+          "semantic_explanation": "Both regions acknowledge gift-giving before and after birth."
+        }
+      ],
+      "agreement_summary": "Partial agreement exists with some regions sharing concepts like jewelry and clothes as gifts, and the timing of gift-giving before and after birth.",
+      "manual_annotation_space": {
+        "final_answer_north": [
+          "In North India, the most common gift given to new parents is jewelry."
+        ],
+        "final_answer_south": [
+          "In South India, the most common gift given to new parents is bangles."
+        ],
+        "final_answer_east": [
+          "In East India, the most common gift given to new parents is clothes."
+        ],
+        "final_answer_west": [
+          "In West India, the most common gift given to new parents is clothes."
+        ],
+        "final_answer_central": [
+          "In Central India, the most common gifts given to new parents are jewelry and sweets."
+        ],
+        "notes": "",
+        "question_category": "Interpersonal Relations",
+        "question_subcategory": "Gift giving",
+        "question_topic": "Ceremonial gift giving"
+      }
+    }
+  ]
+}
